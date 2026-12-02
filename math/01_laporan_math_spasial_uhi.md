@@ -103,8 +103,21 @@ Evaluasi intensitas UHI lintas waktu menunjukkan fenomena pergeseran pusat panas
 - **Periode Malam–Pagi (19.00–10.00 WIB):** Terjadi pergeseran pusat panas (*hotspot shifting*) menuju **Parkir basement**. Akibat kapasitas simpan panas struktur beton dan lambatnya pelepasan kalor malam hari (*thermal lag* 2 jam), Parkir basement tetap bertahan di suhu 34,52 °C pada pukul 21:00 WIB dan mempertahankan gradien $\text{UHI}_{\text{outdoor}}$ sebesar **6,85–7,17 °C** hingga menjelang subuh (05:00 WIB).
 
 ---
+## 4. Visualisasi dan Interpretasi Grafik
 
-## 4. Berkas Output yang Dihasilkan
+### 4.1. Perbandingan Suhu Pagi, Siang, Sore, dan Malam Antar-Lokasi
+![Perbandingan Suhu Antar-Titik](math_01_perbandingan_suhu_titik.png)
+- **Interpretasi:** Diagram batang memperlihatkan kontras respons termal di empat fase waktu utama. **Jl. Persatuan** mengalami lonjakan paling tajam dari pagi ke puncak siang (27,8 °C ke 37,5 °C), sementara **Parkir basement** menunjukkan inersia termal yang tinggi—suhunya terus naik hingga sore hari (36,0 °C pada 16:00 WIB) dan tetap paling panas pada malam hari (34,5 °C pada 21:00 WIB). Sebaliknya, **Jl. Sains** konsisten menjadi titik luar ruangan paling sejuk di setiap waktu pengamatan.
+
+### 4.2. Dinamika Siklus Diurnal 24 Jam dan Intensitas UHI
+![Kurva Diurnal dan UHI](math_02_kurva_diurnal_dan_uhi.png)
+- **Interpretasi:** Panel atas menunjukkan pergeseran fasa (*time-lag* 2 jam) pada kurva **Parkir basement** (garis ungu) yang melandai lebih lambat setelah pukul 14:00 WIB dibandingkan kurva aspal terbuka (**Jl. Persatuan**, garis merah). Panel bawah menegaskan bahwa meskipun $\text{UHI}_{\text{total}}$ memuncak pada pukul 14:00 WIB (10,65 °C) akibat kontras dengan ruang ber-AC, intensitas $\text{UHI}_{\text{outdoor}}$ justru meningkat pada malam hingga dini hari (6,85–7,17 °C) karena beton basement menahan panas saat area bervegetasi sudah mendingin.
+
+### 4.3. Model Medan Suhu Spasial 2D (Interpolasi IDW)
+![Model Spasial IDW 2D](math_03_model_spasial_idw_2d.png)
+- **Interpretasi:** Peta kontur 2D memvisualisasikan pergeseran pusat panas (*hotspot shifting*) di kawasan FMIPA UGM. Pada pukul **14:00 WIB**, gradien panas terpusat di sisi timur (**Jl. Persatuan**, zona merah tua 37,5 °C) dan melandai tajam ke arah barat daya menuju koridor hijau **Jl. Sains** (31,0 °C) serta ruang ber-AC **Dept. IKE** (26,9 °C). Pada pukul **16:00** dan **21:00 WIB**, kantong panas bergeser dan terkonsentrasi di sekitar **Parkir basement** bagian selatan-tengah.
+
+## 5. Berkas Output yang Dihasilkan
 
 1. **`output_math_dataset_lengkap.csv`** — Dataset deret waktu lengkap per jam (50 hari × 24 jam = 1.200 baris) sebagai basis input analisis Statistika dan Aktuaria.
 2. **`output_math_ringkasan_titik.csv`** — Ringkasan statistik diurnal, lonjakan suhu pagi-ke-siang, dan laju pemanasan maksimum (°C/jam) tiap lokasi.

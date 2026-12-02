@@ -46,7 +46,18 @@ $$\text{Skor Exposure} = \text{Skor Bahaya} \times \text{Durasi} \times \text{Bo
 
 ---
 
-## 4. Berkas Output yang Dihasilkan
+## 4. Visualisasi dan Interpretasi Grafik
+
+### 4.1. Proporsi Level Bahaya Suhu pada Jam Kuliah Aktif
+![Matriks Level Bahaya Suhu](aktuaria_01_matriks_level_bahaya.png)
+- **Interpretasi:** Grafik batang bertumpuk memperlihatkan distribusi waktu paparan termal selama jam operasional kampus (08:00–16:00 WIB). **Jl. Persatuan** memiliki proporsi risiko tertinggi karena **66,2%** waktunya berada pada kategori **Bahaya** (40,9%) dan **Sangat Bahaya ≥ 37 °C** (25,3%). **Parkir basement** hampir tidak memiliki jam **Aman** (hanya 0,2%) dengan 92,4% waktu didominasi status **Waspada** dan **Bahaya**, sedangkan **Jl. Sains** mampu mempertahankan hampir separuh jam kuliah (48,9%) tetap pada zona **Aman** tanpa sekalipun menyentuh kategori **Sangat Bahaya**.
+
+### 4.2. Peringkat Skor Exposure dan Prioritas Mitigasi
+![Peringkat Skor Exposure](aktuaria_02_skor_exposure_prioritas.png)
+- **Interpretasi:** Grafik peringkat menggabungkan tingkat bahaya suhu dengan durasi standar (2,0 jam) dan bobot intensitas aktivitas di tiap lokasi. **Jl. Persatuan** menempati peringkat pertama (**Skor Exposure 7,54 — Prioritas P1**) disusul **Parkir basement** (**6,42 — Prioritas P2**), sehingga keduanya menjadi target utama intervensi fisik kampus (penambahan vegetasi peneduh jalur pejalan kaki dan optimalisasi ventilasi mekanis basement).
+
+---
+## 5. Berkas Output yang Dihasilkan
 
 1. **`output_aktuaria_matriks_bahaya.csv`** — Proporsi waktu paparan per kategori bahaya dan skor bahaya rata-rata tiap lokasi.
 2. **`output_aktuaria_skor_exposure.csv`** — Rincian perhitungan skor *exposure* dan peringkat risiko antar-titik.

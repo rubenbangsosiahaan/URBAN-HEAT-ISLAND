@@ -35,7 +35,22 @@ Pengujian dilakukan pada jam kuliah aktif (`08:00–16:00 WIB`, n = 450 observas
 
 ---
 
-## 4. Berkas Output yang Dihasilkan
+## 4. Visualisasi dan Interpretasi Grafik
+
+### 4.1. Matriks Korelasi Pearson Parameter Meteorologi vs Suhu Puncak
+![Heatmap Korelasi Meteorologi](stat_01_heatmap_korelasi_meteorologi.png)
+- **Interpretasi:** *Heatmap* segitiga bawah memperlihatkan pola hubungan linear antara cuaca aktual dan suhu puncak pukul 14:00 WIB. **Kelembapan Relatif (RH)** memiliki korelasi negatif sangat kuat berwarna biru tua (r = -0,82 hingga -0,86) terhadap seluruh titik pengamatan, sedangkan **Radiasi Matahari** berkorelasi positif kuat berwarna merah (r = +0,71 hingga +0,79). Korelasi antar-lokasi luar ruangan yang mendekati sempurna (r = 0,97–1,00) menunjukkan bahwa variasi harian suhu mikro bergerak serempak mengikuti kondisi cuaca regional.
+
+### 4.2. Regresi Linear Sederhana: Kelembapan Udara dan Tutupan Vegetasi
+![Regresi Linear Cuaca dan Vegetasi](stat_02_regresi_linear_cuaca_vegetasi.png)
+- **Interpretasi:** Panel kiri menunjukkan bahwa setiap kenaikan **1% kelembapan relatif** menurunkan suhu puncak **Jl. Persatuan** rata-rata sebesar **0,19 °C** secara signifikan (R² = 0,73, p < 0,0001). Panel kanan menggambarkan efek pendinginan kanopi pohon pada empat titik non-AC: setiap penambahan **10% tutupan vegetasi** berasosiasi dengan penurunan suhu puncak sebesar **0,81 °C** (r = -0,89, R² = 0,79), meskipun pita interval kepercayaan (arsiran merah muda) melebar karena jumlah lokasi pengamatan spasial berjumlah 4 titik (n = 4).
+
+### 4.3. Perbandingan Rata-Rata Suhu Jam Kuliah Antar-Permukaan (One-Way ANOVA)
+![One-Way ANOVA Antar-Permukaan](stat_03_anova_rata_rata_permukaan.png)
+- **Interpretasi:** Diagram batang beserta garis simpangan baku (±SD) memperlihatkan pemisahan yang tegas antar-lima jenis permukaan selama jam kuliah aktif (08:00–16:00 WIB). Suhu rata-rata meningkat berurutan dari **Dept. IKE (AC)** (26,30 °C) hingga **Jl. Persatuan** (34,29 °C) dengan hasil uji global F(4, 2245) = 595,12 (p < 0,0001) dan ukuran efek Eta² = 51,46%, membuktikan bahwa karakteristik penutup lahan menentukan lebih dari separuh variasi suhu yang dirasakan sivitas akademika.
+
+---
+## 5. Berkas Output yang Dihasilkan
 
 1. **`output_stat_matriks_korelasi.csv`** — Matriks korelasi Pearson 10×10 antara parameter cuaca HTML dan suhu puncak lokasi.
 2. **`output_stat_regresi_vegetasi.csv`** — Ringkasan tutupan vegetasi dan suhu puncak pada empat lokasi luar ruangan.
