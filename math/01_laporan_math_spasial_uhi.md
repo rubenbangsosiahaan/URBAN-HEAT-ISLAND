@@ -63,7 +63,7 @@ dengan $S_{\text{out}} = \{\text{sains}, \text{b}, \text{bs}, \text{per}\}$ mere
 ### 2.4. Model Interpolasi Spasial Kontinu 2D (*Inverse Distance Weighting* / IDW)
 Untuk memetakan distribusi medan suhu kontinu $T(x, y, h)$ pada sembarang koordinat $(x, y) \in [0, 700] \times [0, 520]$ di kawasan FMIPA UGM, digunakan metode interpolasi *Inverse Distance Weighting* (IDW) berpangkat $p = 2$:
 
-$$T(x, y, h) = \frac{\sum_{i=1}^{5} w_i(x, y)\,\overline{T}_i(h)}{\sum_{i=1}^{5} w_i(x, y)}, \quad w_i(x, y) = \frac{1}{(x - x_i)^2 + (y - y_i)^2 + \delta}$$
+$$T(x, y, h) = \frac{\sum_{i=1}^{5} w_i(x, y) \overline{T}_i(h)}{\sum_{i=1}^{5} w_i(x, y)}, \quad w_i(x, y) = \frac{1}{(x - x_i)^2 + (y - y_i)^2 + \delta}$$
 
 dengan $\overline{T}_i(h)$ adalah suhu rata-rata 50 hari pada stasiun ke-$i$ dan jam ke-$h$, serta $\delta = 10^{-6}$ sebagai parameter regularisasi untuk mencegah singularitas tepat di titik stasiun.
 
@@ -99,4 +99,17 @@ Evaluasi intensitas UHI lintas waktu menunjukkan fenomena pergeseran pusat panas
 | **16:00** | 34,28 | 10,24 | 6,29 | 6,90 | Jl. Persatuan | Jl. Sains |
 | **21:00** | 31,06 | 8,60 | 6,85 | 7,40 | Parkir basement | Jl. Sains |
 
-* **Periode Siang–Sore (11.00–18.00 WIB
+- **Periode Siang–Sore (11.00–18.00 WIB):** Intensitas UHI mikro mencapai puncaknya pada pukul **14:00 WIB** dengan $\text{UHI}_{\text{total}} = 10,65$ °C (kontras antara **Jl. Persatuan** sebesar 37,52 °C dan ruang ber-AC **Dept. IKE** sebesar 26,87 °C) serta $\text{UHI}_{\text{outdoor}} = 6,48$ °C (kontras antara **Jl. Persatuan** dan koridor hijau **Jl. Sains** sebesar 31,04 °C).
+- **Periode Malam–Pagi (19.00–10.00 WIB):** Terjadi pergeseran pusat panas (*hotspot shifting*) menuju **Parkir basement**. Akibat kapasitas simpan panas struktur beton dan lambatnya pelepasan kalor malam hari (*thermal lag* 2 jam), Parkir basement tetap bertahan di suhu 34,52 °C pada pukul 21:00 WIB dan mempertahankan gradien $\text{UHI}_{\text{outdoor}}$ sebesar **6,85–7,17 °C** hingga menjelang subuh (05:00 WIB).
+
+---
+
+## 4. Berkas Output yang Dihasilkan
+
+1. **`output_math_dataset_lengkap.csv`** — Dataset deret waktu lengkap per jam (50 hari × 24 jam = 1.200 baris) sebagai basis input analisis Statistika dan Aktuaria.
+2. **`output_math_ringkasan_titik.csv`** — Ringkasan statistik diurnal, lonjakan suhu pagi-ke-siang, dan laju pemanasan maksimum (°C/jam) tiap lokasi.
+3. **`output_math_profil_uhi_per_jam.csv`** — Profil intensitas $\text{UHI}_{\text{total}}$ dan $\text{UHI}_{\text{outdoor}}$ rata-rata maupun maksimum pada setiap jam (00:00–23:00 WIB).
+4. **`output_math_grid_spasial_14wib_untuk_CS.csv`** — Medan suhu hasil interpolasi spasial 2D (*IDW*) pada puncak siang 14:00 WIB (140 × 104 titik *grid*).
+5. **`math_01_perbandingan_suhu_titik.png`** — Grafik batang perbandingan suhu pagi, puncak siang, sore, dan malam antar-lokasi.
+6. **`math_02_kurva_diurnal_dan_uhi.png`** — Kurva siklus diurnal 24 jam dan dinamika intensitas UHI total vs *outdoor*.
+7. **`math_03_model_spasial_idw_2d.png`** — Peta kontur distribusi medan suhu 2D FMIPA UGM pada empat fase waktu kunci (08:00, 14:00, 16:00, dan 21:00 WIB).
