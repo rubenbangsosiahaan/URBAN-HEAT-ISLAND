@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+
+
+
+<html lang="id"><head><meta charset="utf-8">
+
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+
+
+<title>Peta Panas FMIPA UGM</title>
+
+
+
+<style>
+
+
+
+:root{--bg:#f6f5f1;--card:#fff;--tx:#1d2320;--mu:#6b736e;--bd:#e2e0d9;--road:#d5d9de;--bld:#e9e7e0;--bldS:#cfcbc0;--lbl:#55605a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+
+
+
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141816;--card:#1e2421;--tx:#ecefed;--mu:#97a19b;--bd:#2f3733;--road:#3a434a;--bld:#2a302d;--bldS:#3d4540;--lbl:#a9b4ae}}
+
+
+
+:root[data-theme="dark"]{--bg:#141816;--card:#1e2421;--tx:#ecefed;--mu:#97a19b;--bd:#2f3733;--road:#3a434a;--bld:#2a302d;--bldS:#3d4540;--lbl:#a9b4ae}
+
+
+
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+
+
+
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+
+
+
+.w{max-width:1100px;margin:0 auto;padding:18px 16px 40px}
+
+
+
+h1{font-size:22px;margin:0 0 2px}p.s{margin:0 0 14px;color:var(--mu);font-size:13px}
+
+
+
+.g{display:grid;grid-template-columns:1.5fr 1fr;gap:14px}@media(max-width:820px){.g{grid-template-columns:1fr}}
+
+
+
+.c{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px}
+
+
+
+.c h2{font-size:13px;margin:0 0 8px;color:var(--mu);font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+
+
+
+svg{width:100%;height:auto;display:block}
+
+
+
+.ctl{display:grid;gap:8px;margin-top:10px}.r{display:flex;align-items:center;gap:10px;font-size:13px}
+
+
+
+.r label{width:64px;color:var(--mu)}.r output{width:118px;text-align:right;font-variant-numeric:tabular-nums}
+
+
+
+input[type=range]{flex:1;accent-color:#e4572e}
+
+
+
+button{border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:8px;padding:6px 12px;font:inherit;cursor:pointer}
+
+
+
+.leg{height:10px;border-radius:5px;margin-top:8px}.lg{display:flex;justify-content:space-between;font-size:11px;color:var(--mu)}
+
+
+
+.st{display:grid;gap:6px}.row{display:flex;align-items:center;gap:8px;padding:7px 9px;border-radius:9px;border:1px solid var(--bd);font-size:13px;cursor:pointer}
+
+
+
+.row.on{border-color:var(--tx)}.row i{width:10px;height:10px;border-radius:50%}.row b{margin-left:auto;font-variant-numeric:tabular-nums}.row small{color:var(--mu)}
+
+
+
+.note{font-size:12px;color:var(--mu);margin-top:10px}
+
+
+
+.mk{cursor:grab}.mk text{pointer-events:none}
+
+
+
+</style></head><body><div class="w">
+
+
+
+<h1>Peta Panas Mikro FMIPA UGM</h1>
+
+
+
+<p class="s">Data harian asli (Open-Meteo, 5 Okt–23 Nov 2026) → jam &amp; titik lokasi disimulasikan. Geser slider atau tekan Play; marker bisa digeser di peta.</p>
+
+
+
+<div class="g"><div>
+
+
+
+<div class="c"><h2>Peta digital (skematik)</h2>
+
+
+
+<svg id="map" viewBox="0 0 700 520" role="img" aria-label="Peta panas">
+
+
+
+<defs><filter id="bl"><feGaussianBlur stdDeviation="14"/></filter></defs>
+
+
+
+<rect width="700" height="520" rx="10" fill="var(--bg)"/>
+
+
+
+<g stroke="var(--road)" stroke-linecap="round" stroke-linejoin="round" fill="none">
+
+
+
+<path d="M650 20 C625 150 600 260 540 510" stroke-width="30"/>
+
+
+
+<path d="M300 40 L700 135" stroke-width="22"/>
+
+
+
+<path d="M0 395 L560 495" stroke-width="22"/>
+
+
+
+<path d="M55 20 C60 150 45 300 35 430" stroke-width="18"/>
+
+
+
+<path d="M40 420 C110 300 190 150 250 40" stroke-width="12"/>
+
+
+
+<path d="M200 250 L560 300 L610 310" stroke-width="12"/>
+
+
+
+<path d="M330 120 L330 460 M520 150 L520 400 M200 250 L200 470" stroke-width="7"/></g>
+
+
+
+<g fill="var(--bld)" stroke="var(--bldS)">
+
+
+
+<rect x="120" y="190" width="120" height="50" rx="6"/><rect x="195" y="285" width="130" height="75" rx="6"/>
+
+
+
+<rect x="390" y="165" width="120" height="60" rx="6"/><rect x="390" y="245" width="110" height="38" rx="6"/>
+
+
+
+<rect x="400" y="335" width="120" height="55" rx="6"/><rect x="120" y="395" width="70" height="40" rx="6" opacity=".6"/></g>
+
+
+
+<g fill="var(--lbl)" font-size="11" text-anchor="middle">
+
+
+
+<text x="180" y="178">Dept. Fisika</text><text x="260" y="378">Dept. Ilmu Komputer &amp; Elektronika</text>
+
+
+
+<text x="450" y="157">Fak. MIPA (Gedung B)</text><text x="445" y="238">Dept. Kimia</text><text x="460" y="328">Gedung C FMIPA</text></g>
+
+
+
+<g fill="var(--mu)" font-size="10" font-style="italic">
+
+
+
+<text transform="translate(615 120) rotate(-84)">Jl. Persatuan</text><text transform="translate(400 90) rotate(14)">Jl. Teknika Sel.</text>
+
+
+
+<text transform="translate(60 480) rotate(10)">Jl. Sains</text><text transform="translate(68 260) rotate(-90)">Jl. Kesehatan</text><text transform="translate(265 275)">Jl. Biologi</text></g>
+
+
+
+<g id="heat" filter="url(#bl)"></g><g id="mks"></g></svg>
+
+
+
+<div class="leg" id="leg"></div><div class="lg"><span>24 °C</span><span>28</span><span>32</span><span>36</span><span>40 °C</span></div>
+
+
+
+<div class="ctl"><div class="r"><label>Hari</label><input id="day" type="range" min="0" max="49" value="0"><output id="dO"></output></div>
+
+
+
+<div class="r"><label>Jam</label><input id="hr" type="range" min="0" max="23" value="13"><output id="hO"></output></div>
+
+
+
+<div class="r"><button id="pl">▶ Play</button><span style="color:var(--mu)">animasi 24 jam</span></div></div></div>
+
+
+
+</div><div style="display:grid;gap:14px;align-content:start">
+
+
+
+<div class="c"><h2>Suhu per titik</h2><div class="st" id="st"></div>
+
+
+
+<div class="note">Suhu titik = model sederhana dari suhu udara FMIPA (data asli): AC menahan IKE, basement menyimpan panas, aspal Jl. Persatuan memanaskan puncak siang.</div></div>
+
+
+
+<div class="c"><h2>Siklus 24 jam (hari terpilih)</h2><svg id="c1" viewBox="0 0 400 210"></svg></div>
+
+
+
+<div class="c"><h2>Data asli harian: min / rata-rata / maks</h2><svg id="c2" viewBox="0 0 400 190"></svg></div>
+
+
+
+</div></div></div>
+
+
+
+<script>
+
+
+
+const D=[["2026-10-05",23.4,27.9,35.8,67,6.3,14.2,31.6,40.3],["2026-10-06",22.7,27.5,34.9,69,7.2,18.3,31.1,39.2],["2026-10-07",24.2,27.7,34.9,67,6.8,15,31.2,38.4],["2026-10-08",23.3,27.5,33.2,69,5.9,13.4,31.3,37.1],["2026-10-09",24.7,27.8,32.7,66,5.5,12.6,31.4,36.6],["2026-10-10",23.4,28.1,33.6,63,5.6,14.7,31.3,37.6],["2026-10-11",23.5,28.6,35.1,64,7,17.2,32.1,39],["2026-10-12",25.5,29,35.6,58,6,18.6,31.7,38],["2026-10-13",23.4,28.7,36.6,57,6.8,22,31.5,40.4],["2026-10-14",23.1,28.5,37.4,65,7.4,20.9,32.1,40.6],["2026-10-15",22.9,28.7,36.4,66,6.5,19.6,32.6,39.5],["2026-10-16",24.2,28.7,35.9,64,7.5,19.7,32.1,39.5],["2026-10-17",22.1,27.8,35,67,8,15.5,31.2,38.8],["2026-10-18",23.5,28.1,34.3,70,7.3,15.8,31.9,37],["2026-10-19",24.2,28.2,34.3,71,7.6,15,32.4,38.9],["2026-10-20",24.2,27.8,33.6,74,7,15.7,32.1,37.9],["2026-10-21",23.7,27.6,33.9,78,6.7,14.1,32.5,39.7],["2026-10-22",23.4,27.3,32.7,74,7.4,13.9,31.5,37.4],["2026-10-23",23.6,26.5,31,80,7.1,12.4,31,35.7],["2026-10-24",23.3,25.8,29.2,81,7,14,29.9,32.7],["2026-10-25",24,26.3,30.2,79,5.7,12.7,30.6,34],["2026-10-26",23.7,26.1,30.6,84,3.9,9.6,31.3,36.6],["2026-10-27",24,25.9,30.5,86,2.8,5.7,31.2,36.8],["2026-10-28",23.5,25.8,28.7,87,4.7,9.4,30.8,33.9],["2026-10-29",23.8,26.9,31.9,85,5.2,11.3,32.4,39],["2026-10-30",24,26.5,31.5,88,4.8,13.6,32,36.2],["2026-10-31",23.7,26.6,30.6,82,5.9,14.5,31.4,35.3],["2026-11-01",23.8,27.1,32.3,79,5.4,16.2,32,37.6],["2026-11-02",23.3,26.1,30.2,84,5.3,12,30.9,34.4],["2026-11-03",23,26.6,31.3,79,6.1,12.8,31.2,36.2],["2026-11-04",23.7,27.4,33.5,79,5.7,15.4,32.5,38.8],["2026-11-05",24.4,27,31.3,80,7.2,13.4,31.8,36.4],["2026-11-06",23.5,26.7,30.9,81,7.2,13.2,31.4,37.2],["2026-11-07",23.8,26.8,31.7,79,6.6,14.1,31.4,37.5],["2026-11-08",22.8,26.9,32.5,77,7.1,13.5,31.2,38.1],["2026-11-09",23.7,27.7,32.8,77,7.3,12.4,32.4,38.8],["2026-11-10",24.1,27.3,32.6,81,5.8,14.6,32.5,39.4],["2026-11-11",24.5,26.7,30.9,84,4,6.9,32.1,36.4],["2026-11-12",24.1,26.4,32.1,87,4.8,13.3,32,39.6],["2026-11-13",24.7,27.6,32.5,83,5.1,12.6,33.5,39.3],["2026-11-14",24.9,28,33.1,81,5.6,13.3,33.7,39.5],["2026-11-15",24.3,26.8,30.8,88,5.7,9.1,32.6,36.9],["2026-11-16",25,26.8,31,88,5.7,9.4,32.6,37.8],["2026-11-17",24.8,26.4,30.6,88,4.1,12,32.2,37.4],["2026-11-18",24.1,26.4,30.7,89,4.3,9,32.2,38.3],["2026-11-19",23.6,26.2,31.5,89,2.8,6,32.1,38.6],["2026-11-20",24,26.6,31.3,87,4.5,8.5,32.3,37.4],["2026-11-21",24.4,26.5,30.6,88,4.1,10.8,32.2,35.5],["2026-11-22",24.4,26.9,31.2,85,3.9,9.7,32.7,37.2],["2026-11-23",24.7,27.2,30.8,85,4.2,13.1,33,37.6]];
+
+
+
+const S=[{id:'ike',n:'Dept. IKE (AC)',x:262,y:322,c:'#2a9d8f'},{id:'sains',n:'Jl. Sains',x:300,y:441,c:'#4c8dd6'},
+
+
+
+{id:'b',n:'Gedung B FMIPA',x:450,y:195,c:'#e9a23b'},{id:'bs',n:'Parkir basement',x:470,y:372,c:'#a05bd1'},{id:'per',n:'Jl. Persatuan',x:597,y:262,c:'#e4572e'}];
+
+
+
+const $=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg';
+
+
+
+function curve(h){h=((h%24)+24)%24;if(h>=5.5&&h<=14){return(1-Math.cos(Math.PI*(h-5.5)/8.5))/2}const d=((h-14+24)%24)/15.5;return(1+Math.cos(Math.PI*d))/2}
+
+
+
+const base=(r,h)=>r[1]+(r[3]-r[1])*curve(h);
+
+
+
+function nz(di,h,k){return Math.sin(di*12.9+h*7.3+k*3.1)*0.25}
+
+
+
+function temp(id,di,h){const r=D[di],T=base(r,h),f=curve(h),m=r[2],k=S.findIndex(s=>s.id==id);let v;
+
+
+
+if(id=='ike')v=25+0.25*(T-25);else if(id=='bs')v=0.7*base(r,h-2)+0.3*m+5;else if(id=='per')v=T+1.5+3.5*f;
+
+
+
+else if(id=='b')v=T+0.3+1.0*f;else v=T-0.8-0.7*f;return v+nz(di,h,k)}
+
+
+
+const stops=[[24,[58,110,200]],[28,[240,220,90]],[32,[245,150,50]],[36,[225,60,40]],[40,[140,20,30]]];
+
+
+
+function col(t){t=Math.max(24,Math.min(40,t));for(let i=1;i<stops.length;i++){if(t<=stops[i][0]){const a=stops[i-1],b=stops[i],u=(t-a[0])/(b[0]-a[0]);return'rgb('+a[1].map((x,j)=>Math.round(x+(b[1][j]-x)*u)).join(',')+')'}}}
+
+
+
+$('leg').style.background='linear-gradient(90deg,'+[24,28,32,36,40].map(col).join(',')+')';
+
+
+
+let sel='per',tm;
+
+
+
+const fmtD=i=>{const d=new Date(D[i][0]+'T00:00');return d.toLocaleDateString('id-ID',{day:'numeric',month:'short'})};
+
+
+
+function el(n,a,p){const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);(p||document.createElementNS(NS,'g')).appendChild&&p&&p.appendChild(e);return e}
+
+
+
+function draw(){const di=+$('day').value,h=+$('hr').value;$('dO').textContent=fmtD(di)+' · basis '+D[di][2]+'°';$('hO').textContent=String(h).padStart(2,'0')+':00 WIB';
+
+
+
+const H=$('heat'),M=$('mks'),L=$('st');H.innerHTML='';M.innerHTML='';L.innerHTML='';
+
+
+
+S.forEach(s=>{const t=temp(s.id,di,h);el('circle',{cx:s.x,cy:s.y,r:78,fill:col(t),opacity:.8},H);
+
+
+
+const g=el('g',{class:'mk',transform:`translate(${s.x} ${s.y})`},M);el('circle',{r:16,fill:col(t),stroke:'#fff','stroke-width':2.5},g);
+
+
+
+const tx=el('text',{y:4,'text-anchor':'middle','font-size':11,'font-weight':700,fill:'#fff',stroke:'rgba(0,0,0,.45)','stroke-width':2.5,'paint-order':'stroke'},g);tx.textContent=t.toFixed(0)+'°';
+
+
+
+g.addEventListener('pointerdown',e=>{g.setPointerCapture(e.pointerId);const mv=ev=>{const p=$('map').createSVGPoint();p.x=ev.clientX;p.y=ev.clientY;const q=p.matrixTransform($('map').getScreenCTM().inverse());s.x=Math.max(10,Math.min(690,q.x));s.y=Math.max(10,Math.min(510,q.y));g.setAttribute('transform',`translate(${s.x} ${s.y})`);H.children[S.indexOf(s)].setAttribute('cx',s.x);H.children[S.indexOf(s)].setAttribute('cy',s.y)};const up=()=>{g.removeEventListener('pointermove',mv);g.removeEventListener('pointerup',up)};g.addEventListener('pointermove',mv);g.addEventListener('pointerup',up)});
+
+
+
+const r=document.createElement('div');r.className='row'+(sel==s.id?' on':'');r.innerHTML=`<i style="background:${s.c}"></i>${s.n}<b>${t.toFixed(1)}°C</b>`;r.onclick=()=>{sel=s.id;draw()};L.appendChild(r)});
+
+
+
+c1(di,h);c2(di)}
+
+
+
+function line(svg,pts,c,w,dash){const p=document.createElementNS(NS,'path');p.setAttribute('d','M'+pts.map(q=>q.join(' ')).join('L'));p.setAttribute('fill','none');p.setAttribute('stroke',c);p.setAttribute('stroke-width',w);if(dash)p.setAttribute('stroke-dasharray',dash);svg.appendChild(p)}
+
+
+
+function txt(svg,x,y,s,a){const t=document.createElementNS(NS,'text');t.setAttribute('x',x);t.setAttribute('y',y);t.setAttribute('font-size',10);t.setAttribute('fill','var(--mu)');if(a)t.setAttribute('text-anchor',a);t.textContent=s;svg.appendChild(t)}
+
+
+
+function axes(svg,lo,hi,x0,x1,y0,y1){for(let v=Math.ceil(lo/4)*4;v<=hi;v+=4){const y=y1-(v-lo)/(hi-lo)*(y1-y0);line(svg,[[x0,y],[x1,y]],'var(--bd)',1);txt(svg,x0-4,y+3,v,'end')}}
+
+
+
+function c1(di,h){const v=$('c1');v.innerHTML='';const x0=30,x1=390,y0=10,y1=185,lo=20,hi=44;axes(v,lo,hi,x0,x1,y0,y1);
+
+
+
+const X=t=>x0+t/23*(x1-x0),Y=t=>y1-(t-lo)/(hi-lo)*(y1-y0);
+
+
+
+S.forEach(s=>{line(v,[...Array(24).keys()].map(t=>[X(t),Y(temp(s.id,di,t))]),s.c,s.id==sel?3:1.5)});
+
+
+
+line(v,[[X(h),y0],[X(h),y1]],'var(--tx)',1,'3 3');[0,6,12,18,23].forEach(t=>txt(v,X(t),200,t+':00','middle'))}
+
+
+
+function c2(di){const v=$('c2');v.innerHTML='';const x0=30,x1=390,y0=10,y1=165,lo=20,hi=40;axes(v,lo,hi,x0,x1,y0,y1);
+
+
+
+const X=i=>x0+i/49*(x1-x0),Y=t=>y1-(t-lo)/(hi-lo)*(y1-y0);
+
+
+
+[[1,'#4c8dd6'],[2,'#e9a23b'],[3,'#e4572e']].forEach(([k,c])=>line(v,D.map((r,i)=>[X(i),Y(r[k])]),c,2));
+
+
+
+line(v,[[X(di),y0],[X(di),y1]],'var(--tx)',1,'3 3');[0,12,24,36,49].forEach(i=>txt(v,X(i),180,fmtD(i),i==0?'start':i==49?'end':'middle'))}
+
+
+
+$('day').oninput=$('hr').oninput=draw;
+
+
+$('pl').onclick=()=>{if(tm){clearInterval(tm);tm=0;$('pl').textContent='▶ Play';return}$('pl').textContent='⏸ Pause';tm=setInterval(()=>{$('hr').value=(+$('hr').value+1)%24;draw()},500)};
+
+
+
+draw();
+
+
+
+</script></body></html>

@@ -1,0 +1,6 @@
+Ranking_Risiko,Lokasi,Skor_Exposure,Aktivitas_Tipikal,Level_Prioritas,Target_Penurunan_Suhu,Rekomendasi_Mitigasi
+1,Jl. Persatuan,7.54,Paparan Matahari Langsung,P1 - Sangat Tinggi,"2,0 - 3,0 °C",Penambahan kanopi pohon peneduh jalur pejalan kaki & penerapan perkerasan ber-albedo tinggi / zona teduh tunggu.
+2,Parkir basement,6.42,Parkir / Manuver Kendaraan,P2 - Tinggi,"2,0 - 2,5 °C","Optimalisasi ventilasi mekanis / exhaust ducting, pembatasan idling kendaraan, dan penandaan zona istirahat berventilasi."
+3,Gedung B FMIPA,4.13,Transisi / Tunggu Antar-Kelas,P3 - Sedang,"1,5 - 2,0 °C","Penambahan tirai/shading selasar semi-terbuka, kipas sirkulasi udara, dan penyediaan titik hidrasi di area tunggu."
+4,Jl. Sains,3.69,Jalan Kaki / Mobilitas Kampus,P4 - Rendah-Sedang,"0,5 - 1,0 °C",Pemeliharaan kerapatan kanopi eksisting dan pengalihan rute jalan kaki puncak siang (12.00–15.00 WIB) ke koridor berkanopi.
+5,Dept. IKE (AC),1.7,Kuliah / Riset Dalam Ruang,P5 - Terkendali,"0,0 - 0,5 °C",Pemeliharaan rutin filter/setpoint AC (25–26 °C) dan kalibrasi suhu transisi saat mahasiswa masuk dari luar ruangan.

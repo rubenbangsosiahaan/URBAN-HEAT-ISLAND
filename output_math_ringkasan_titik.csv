@@ -1,0 +1,7 @@
+Titik_Pengamatan,Kolom,Rata2_Harian_C,Std_Dev_C,Min_Absolut_C,Max_Absolut_C,Rentang_Diurnal_C,Rata2_08_WIB,Rata2_12_WIB,Rata2_14_WIB,Rata2_16_WIB,Rata2_21_WIB,Lonjakan_08_ke_14_C,Laju_Panas_Max_C_per_jam
+Basis Udara (Open-Meteo),Suhu_Udara_Basis_C,28.19,3.33,22.1,37.4,15.3,25.58,31.39,32.53,32.18,28.85,6.95,1.58
+Dept. IKE (AC),Dept_IKE_AC_C,25.8,0.85,24.1,28.1,4.0,25.13,26.63,26.87,26.77,25.93,1.74,0.41
+Jl. Sains,Jl_Sains_C,27.04,3.1,21.2,36.1,14.9,24.65,29.96,31.04,30.73,27.67,6.38,1.44
+Gedung B FMIPA,Gedung_B_FMIPA_C,28.99,3.66,22.4,38.5,16.1,26.06,32.59,33.82,33.41,29.69,7.76,1.79
+Parkir basement,Parkir_Basement_C,32.89,2.42,28.8,39.7,10.9,29.92,33.14,35.14,35.95,34.52,5.22,1.09
+Jl. Persatuan,Jl_Persatuan_C,31.44,4.5,23.6,42.2,18.6,27.76,35.96,37.52,37.01,32.34,9.76,2.24

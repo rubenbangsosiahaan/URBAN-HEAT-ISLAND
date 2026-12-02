@@ -1,0 +1,11 @@
+Permukaan_A,Permukaan_B,Selisih_Mean_C,CI_95_Bawah,CI_95_Atas,p_Tukey_HSD,Signifikan
+Dept. IKE (AC),Jl. Sains,-2.62,-3.13,-2.11,0.0,Ya (p < 0.001)
+Dept. IKE (AC),Gedung B FMIPA,-4.95,-5.46,-4.44,0.0,Ya (p < 0.001)
+Dept. IKE (AC),Parkir basement,-6.76,-7.27,-6.26,0.0,Ya (p < 0.001)
+Dept. IKE (AC),Jl. Persatuan,-7.99,-8.5,-7.48,0.0,Ya (p < 0.001)
+Jl. Sains,Gedung B FMIPA,-2.33,-2.84,-1.83,0.0,Ya (p < 0.001)
+Jl. Sains,Parkir basement,-4.15,-4.65,-3.64,0.0,Ya (p < 0.001)
+Jl. Sains,Jl. Persatuan,-5.37,-5.88,-4.86,0.0,Ya (p < 0.001)
+Gedung B FMIPA,Parkir basement,-1.81,-2.32,-1.3,0.0,Ya (p < 0.001)
+Gedung B FMIPA,Jl. Persatuan,-3.04,-3.55,-2.53,0.0,Ya (p < 0.001)
+Parkir basement,Jl. Persatuan,-1.23,-1.74,-0.72,0.0,Ya (p < 0.001)

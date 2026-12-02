@@ -1,0 +1,6 @@
+Lokasi,Jenis_Permukaan,Mean_Suhu_Kuliah_C,Max_Suhu_Kuliah_C,Skor_Bahaya_Rata2,Pct_Aman,Pct_Waspada,Pct_Bahaya,Pct_Sangat_Bahaya
+Dept. IKE (AC),Ruang Ber-AC,26.3,28.1,1.0,100.0,0.0,0.0,0.0
+Jl. Sains,Koridor Hijau (Kanopi),28.92,36.1,1.6,48.9,42.0,9.1,0.0
+Gedung B FMIPA,Semi-Terbuka,31.25,38.5,2.06,26.7,43.8,26.0,3.6
+Parkir basement,Beton Tertutup,33.07,39.7,2.57,0.2,50.2,42.2,7.3
+Jl. Persatuan,Aspal Terbuka,34.29,42.2,2.79,12.2,21.6,40.9,25.3
