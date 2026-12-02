@@ -23,7 +23,7 @@ STATION_META = [
 ]
 
 
-def load_data(csv_path: str | Path = "output_math_dataset_lengkap.csv") -> tuple[pd.DataFrame, pd.DataFrame]:
+def load_data(csv_path: str | Path = "../math/output_math_dataset_lengkap.csv") -> tuple[pd.DataFrame, pd.DataFrame]:
     df_hourly = pd.read_csv(csv_path)
     df_campus = df_hourly[(df_hourly["Jam_Int"] >= 8) & (df_hourly["Jam_Int"] <= 16)].copy()
     df_peak14 = df_hourly[df_hourly["Jam_Int"] == 14].copy().reset_index(drop=True)
@@ -326,7 +326,7 @@ def generate_all_plots(
 # ==============================================================================
 
 if __name__ == "__main__":
-    df_campus, df_peak14 = load_data("output_math_dataset_lengkap.csv")
+    df_campus, df_peak14 = load_data("../math/output_math_dataset_lengkap.csv")
 
     corr_mat = compute_correlation_matrix(df_peak14)
     df_veg, reg_rh, reg_veg = run_simple_regressions(df_peak14, df_campus)

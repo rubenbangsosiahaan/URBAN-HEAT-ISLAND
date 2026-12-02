@@ -180,7 +180,7 @@ def generate_plots(df_hazard: pd.DataFrame, df_exposure: pd.DataFrame, durasi_ja
 # ==============================================================================
 
 if __name__ == "__main__":
-    df_hourly = pd.read_csv("output_math_dataset_lengkap.csv")
+    df_hourly = pd.read_csv("../math/output_math_dataset_lengkap.csv")
     df_campus = df_hourly[(df_hourly["Jam_Int"] >= 8) & (df_hourly["Jam_Int"] <= 16)].copy()
 
     durasi = 2.0
